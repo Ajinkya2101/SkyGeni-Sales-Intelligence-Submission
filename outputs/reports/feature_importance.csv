@@ -1,0 +1,17 @@
+feature,coefficient,abs_coefficient,direction
+cycle_vs_segment_median,1.2046265652284145,1.2046265652284145,Increases Loss Risk
+sales_cycle_days,-1.1861546709893471,1.1861546709893471,Decreases Loss Risk
+product_win_rate,0.2608798732295145,0.2608798732295145,Increases Loss Risk
+region_win_rate,0.1986774840903068,0.1986774840903068,Increases Loss Risk
+rep_historical_win_rate,0.13279757645121076,0.13279757645121076,Increases Loss Risk
+industry_win_rate,0.0673685329200093,0.0673685329200093,Increases Loss Risk
+lead_source_win_rate,0.05994401718151436,0.05994401718151436,Increases Loss Risk
+deal_stage_ordinal,-0.054124111266692594,0.054124111266692594,Decreases Loss Risk
+rep_avg_deal_size,-0.0502357839786677,0.0502357839786677,Decreases Loss Risk
+rep_deal_count,-0.04682008675403464,0.04682008675403464,Decreases Loss Risk
+amount_per_cycle_day,-0.04166768766751795,0.04166768766751795,Decreases Loss Risk
+deal_amount_log,-0.022907349463333296,0.022907349463333296,Decreases Loss Risk
+is_large_deal,0.006873638318393939,0.006873638318393939,Increases Loss Risk
+amount_vs_segment_median,0.0029701209021873462,0.0029701209021873462,Increases Loss Risk
+is_long_cycle,-0.001919251198603085,0.001919251198603085,Decreases Loss Risk
+is_quarter_end_deal,7.865391539496868e-05,7.865391539496868e-05,Increases Loss Risk

@@ -1,0 +1,54 @@
+{
+  "generated_at": "2026-02-08T10:30:10.163811",
+  "pipeline_risk_summary": {
+    "total_deals": 5000,
+    "total_pipeline_value": 131432464,
+    "risk_distribution": {
+      "Critical": {
+        "count": 14,
+        "total_value": 164487,
+        "avg_loss_probability": 0.7577380316457958
+      },
+      "High": {
+        "count": 1498,
+        "total_value": 36108983,
+        "avg_loss_probability": 0.6488919516496682
+      },
+      "Medium": {
+        "count": 2740,
+        "total_value": 72947981,
+        "avg_loss_probability": 0.5299382502186633
+      },
+      "Low": {
+        "count": 748,
+        "total_value": 22211013,
+        "avg_loss_probability": 0.4041579385848988
+      }
+    },
+    "at_risk_value": 36273470,
+    "expected_revenue": 60491460.77471247
+  },
+  "model_metrics": {
+    "auc_roc": 0.5875730222539168,
+    "brier_score": 0.24179421907447576,
+    "log_loss": 0.6763190754363375,
+    "calibration_bins": {
+      "predicted": [
+        0.2872241414764336,
+        0.36799306108699265,
+        0.45724688894765986,
+        0.5520174100975661,
+        0.6424222246097641,
+        0.7229589692236027
+      ],
+      "actual": [
+        0.125,
+        0.3902439024390244,
+        0.49038461538461536,
+        0.5347043701799485,
+        0.6263001485884101,
+        0.7771084337349398
+      ]
+    }
+  }
+}
